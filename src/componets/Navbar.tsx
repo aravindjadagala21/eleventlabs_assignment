@@ -1,7 +1,7 @@
 import Link from "next/link"
 export default function Navbar(){
     return(
-        <nav className="flex px-2 h-12 items-center justify-between gap-2 border ">
+        <nav className="w-full flex px-2 h-12 items-center justify-between gap-2 border ">
 
             <div className=" text-xl font-[700] text-black">
                 <Link href="/">IIEleventLabs</Link>
