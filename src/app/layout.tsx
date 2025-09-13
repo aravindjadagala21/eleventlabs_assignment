@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-
+import Navbar from "@/componets/Navbar";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -9,14 +9,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-  main,
 }: Readonly<{
-  children: React.ReactNode,
-  main:React.ReactNode,
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
       <body>
+        <Navbar/>
       <div>
         {children}
       </div>

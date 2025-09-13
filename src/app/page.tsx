@@ -5,10 +5,9 @@ import Mainlayout from "@/componets/mainsection";
 import Container from "@/componets/Container";
 export default function Home() {
   return (
-  <main className="w-full min-h-full  flex flex-col  items-center">
-    <div className="w-[375px] h-full flex flex-col">
+  <main className="w-full min-h-full  flex flex-col  items-center p-5">
+    <div className="max-w-[800px] w-full h-full flex flex-col">
       <div>
-    <Navbar/>
     <HeroSection/>
     </div>
 

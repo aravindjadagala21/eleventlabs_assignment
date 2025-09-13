@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+------------------
+## 🔊 Text-to-Speech Demo
+
+Currently, the project does not have a real backend API.  
+For testing purposes, we are using a **demo audio URL** instead of fetching from an API:
+
+```ts
+// Temporary demo audio URL (replace with your API later)
+const audioUrl = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";

@@ -96,7 +96,11 @@ export default function Text_Speech() {
   }
 
   return (
-    <div className="w-full h-full flex flex-col p-3 bg-gray-100">
+    <div className="w-full h-full flex flex-col p-3
+     bg-gray-100 "
+      style={{
+    }}
+     >
       <div className="w-full bg-white shadow-md rounded-2xl flex flex-col">
         <div className="flex flex-col flex-1">
           <textarea
@@ -149,7 +153,9 @@ export default function Text_Speech() {
             </button>
 
             {open && (
-              <div className="absolute mt-2 w-48 border rounded-lg bg-white shadow-md z-10 max-h-60 overflow-y-auto">
+              <div className="absolute mt-2 w-48
+
+               border rounded-lg bg-white shadow-md z-10 max-h-60 overflow-y-auto">
                 {languages.map((lang) => (
                   <button
                     key={lang.code}
@@ -179,7 +185,7 @@ export default function Text_Speech() {
             onClick={handleSubmit}
             className="bg-black w-[40px] h-[40px] flex justify-center items-center rounded-full"
           >
-            {audioRef.current?.paused ? (
+            {!audioRef.current?.paused ? (
               <CgPlayButton size={28} color="white" />
             ) : (
               <IoIosPause size={28} color="white" />

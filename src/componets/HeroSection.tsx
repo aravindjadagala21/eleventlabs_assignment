@@ -1,7 +1,7 @@
 
 export default function HeroSection(){
     return(
-        <section className="p-5 border flex flex-col gap-5">
+        <section className="p-5  flex flex-col gap-10">
             <h1 className="text-3xl font-[500] text-center">
                 The most realistic voice AI platform
             </h1>
